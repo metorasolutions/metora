@@ -1,0 +1,31 @@
+# Metora Solutions
+
+> Metora Solutions LLC is a Service-Disabled Veteran-Owned Small Business (SDVOSB) and HUBZone-certified government program advisory firm based in Murphy, North Carolina. It provides independent program review and IV&V, AI governance, mission support, teaming program support, and workforce upskilling for federal, state, local, and tribal government. The firm is SAM.gov registered. Founder: Dee Anthony, a retired US Navy Commander with more than 32 years in IT consulting and executive leadership. Phone: +1-828-521-0633. Email: info@metorasolutions.com.
+
+## Services
+
+- [Independent Verification and Validation (IV&V)](https://www.metora.solutions/ivv.html): Independent program review, acquisition advisory, and decision support for government IT, powered by PAVE: Policy Aware Validation and Estimation.
+- [AI Governance](https://www.metora.solutions/ai-governance.html): Independent AI readiness assessments and governance frameworks for government agencies. Aligned with NIST AI RMF and federal mandates.
+- [Teaming and Program Support](https://www.metora.solutions/teaming-program-support.html): Strategic teaming coordination and program support for primes, subcontractors, and government agencies. SDVOSB-certified teaming partner.
+- [Training and Workforce Upskilling](https://www.metora.solutions/upskilling.html): Practical, personalized AI training for federal professionals, executives, and career growth. Zero coding. Measurable ROI from day one.
+
+## Company
+
+- [Our Story](https://www.metora.solutions/story.html): Founded by retired Navy Commander Dee Anthony after 32+ years in IT leadership, Metora Solutions brings independent oversight to government technology programs.
+- [Book a Call](https://www.metora.solutions/book-a-call.html): Book a short introductory call with Metora Solutions.
+- [Data Usage](https://www.metora.solutions/data-usage.html): How Metora handles data.
+- [Privacy Policy](https://www.metora.solutions/privacy.html)
+- [Legal](https://www.metora.solutions/legal.html)
+
+## Publications
+
+- [The Exchange Daily](https://www.metora.solutions/edu/): A weekday executive IT newscast for public-sector and enterprise IT leaders, three to five stories a day with one takeaway each.
+- [The Exchange Weekly](https://www.metora.solutions/edu/weekly/): The Friday briefing edition of The Exchange, with full editions published on the site.
+- [The Exchange Daily overview](https://www.metora.solutions/exchange-daily.html): The Exchange: in-depth analysis on the week's most consequential technology and policy developments, for executives and decision makers.
+
+## Contact
+
+- Phone: +1-828-521-0633
+- Email: info@metorasolutions.com
+- Location: Murphy, North Carolina, United States
+- LinkedIn: https://www.linkedin.com/company/metora-solutions
